@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/vishnubv944/.hermes/logs/curator/20260517-092747",
+  "last_run_at": "2026-05-17T09:27:47.909771+00:00",
+  "last_run_duration_seconds": 70.187905,
+  "last_run_summary": "auto: no changes; llm: ## Consolidation Pass Summary\n\nScanned the full candidate list of 2 agent-created skills. Here's what I found:\n\n### Skills Analyzed\n\n| Skill | Domain | Structure | Assessment |\n|-------|--------|-----------|------------|\n| `ai-native-pkm` |…",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 1
+}

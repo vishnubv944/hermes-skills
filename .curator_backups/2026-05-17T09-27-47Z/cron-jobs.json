@@ -1,0 +1,85 @@
+{
+  "jobs": [
+    {
+      "id": "bbb5164a09c2",
+      "name": "Todoist to Notion Sync",
+      "prompt": "Run the Todoist to Notion sync script at /home/vishnubv944/.hermes/scripts/todoist-to-notion-sync.py\n\nThis script:\n1. Fetches new tasks from Todoist inbox using the `td inbox --json` command\n2. Creates them in the Notion Ultimate Brain Tasks database using the `ntn` CLI\n3. Tracks synced task IDs in /home/vishnubv944/.hermes/todoist-sync-log.txt to avoid duplicates\n\nThe script is already tested and working. Just execute it and report the output.",
+      "skills": [
+        "ultimate-brain"
+      ],
+      "skill": "ultimate-brain",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 15,
+        "display": "every 15m"
+      },
+      "schedule_display": "every 15m",
+      "repeat": {
+        "times": null,
+        "completed": 12
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-17T11:45:33.878260+05:30",
+      "next_run_at": "2026-05-17T15:02:12.024574+05:30",
+      "last_run_at": "2026-05-17T14:47:12.024574+05:30",
+      "last_status": "error",
+      "last_error": "Blocked: prompt matches threat pattern 'exfil_curl_auth_header'. Cron prompts must not contain injection or exfiltration payloads.",
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": [
+        "terminal"
+      ],
+      "workdir": null
+    },
+    {
+      "id": "171dab989eab",
+      "name": "Notion Cache Sync",
+      "prompt": "Run the Notion cache sync script: python3 /home/vishnubv944/.hermes/scripts/notion-cache-sync.py\n\nThis syncs all Ultimate Brain databases from Notion to local markdown files in ~/.hermes/memory/ for fast searching and context retrieval. One-way sync only (Notion \u2192 local).",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 60,
+        "display": "every 60m"
+      },
+      "schedule_display": "every 60m",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-17T12:52:17.989225+05:30",
+      "next_run_at": "2026-05-17T15:53:47.841182+05:30",
+      "last_run_at": "2026-05-17T14:53:47.841182+05:30",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": [
+        "terminal"
+      ],
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-05-17T14:53:47.841805+05:30"
+}
